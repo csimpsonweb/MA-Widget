@@ -9,6 +9,12 @@ config/credentials.php
 # Dependencies
 /vendor/
 composer.lock
+node_modules/
+
+# Playwright
+playwright-report/
+test-results/
+test-results.json
 
 # IDE files
 .idea/
